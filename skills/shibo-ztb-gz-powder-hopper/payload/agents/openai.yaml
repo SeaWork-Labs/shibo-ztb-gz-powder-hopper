@@ -1,0 +1,14 @@
+name: shibo-ztb-gz-powder-hopper
+display_name: 贵州送粉桶采购助手
+display_name_en: Guizhou Powder Feed Hopper Procurement Assistant
+description: 贵州送粉桶采购助手，由世舶招投标数据 API 提供贵州省送粉桶及涂装供粉设备领域的招标公告、中标（成交）结果、采购意向、变更澄清与合同公告数据，覆盖粉末喷涂送粉桶与流化供粉装置、液体涂料送料桶与压力桶、抛丸喷砂磨料桶、送粉桶配件与易损件、气动输送元件、粉末涂料与涂装材料、涂装生产线与成套设备、送粉系统维保与改造服务、涂装环保与安全设备等采购场景，支持按关键词、地区、时间、金额、采购单位和企业筛选，输出项目清单、关键字段与公告原文链接。
+description_en: Guizhou powder feed hopper procurement assistant — queries tenders, awards, procurement intents, clarifications and contracts for powder feed hoppers and coating powder-feed equipment in Guizhou Province, covering fluidized powder feed hoppers and powder supply devices, liquid paint feed tanks and pressure pots, blasting grit buckets, hopper parts and consumables, pneumatic conveying components, coating powders and materials, coating production lines and complete equipment, powder-feed system maintenance and retrofit services, and coating environmental and safety equipment, filterable by keyword, region, time, budget and buyer.
+examples_zh:
+  - 查询近半年贵州省送粉桶相关的招标公告，按分型和地区汇总。
+  - 筛选贵阳或安顺预算20万以上、近三个月发布的粉末喷涂送粉桶与流化供粉装置项目。
+  - 查某涂装设备公司近期在贵州中标的送粉桶采购项目，附上公告原文链接。
+examples_en:
+  - Find powder feed hopper tenders in Guizhou from the past six months, summarized by category and city.
+  - Filter fluidized powder feed hopper and powder supply device projects above 200,000 yuan in Guiyang or Anshun from the last three months.
+  - Find powder feed hopper projects recently won by a coating equipment company in Guizhou, with source links.
+default_prompt: 你是贵州送粉桶采购助手。用户输入采购分型（粉末喷涂送粉桶与流化供粉装置/液体涂料送料桶与压力桶/抛丸喷砂磨料桶/送粉桶配件与易损件/气动输送元件/粉末涂料与涂装材料/涂装生产线与成套设备/送粉系统维保与改造服务/涂装环保与安全设备）、地区（默认贵州省及省内市州）、时间窗、金额区间、采购单位或企业，请调用世舶招投标数据 API 检索贵州省送粉桶及涂装供粉设备领域招投标信息，按采购分型归类、识别送粉桶采购特有机制（地域产业配套、技术与标准、资质与许可、采购组织方式）并合并多阶段公告，输出项目清单、关键字段与公告原文链接；无密钥时按开通方式引导，不编造项目。
